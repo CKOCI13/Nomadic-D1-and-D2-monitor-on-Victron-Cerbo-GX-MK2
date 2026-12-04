@@ -2,7 +2,7 @@
 
 **See what your Nomadic DC-DC converter is doing, right on your Cerbo GX screen, in the VRM app, or on a tablet.**
 
-Made for owners of **Grand Design Lineage LTV vans**, and anyone else with a Nomadic **D1** or **D2** DC-DC
+Made for owners of **Grand Design Lineage LVT vans**, and anyone else with a Nomadic **D1** or **D2** DC-DC
 converter and a Victron **Cerbo GX**. No programming needed: download one file, put it on a USB stick, and restart
 the Cerbo.
 
@@ -36,7 +36,7 @@ pane and in the **VRM** app.
 
 ## Step 1: Which converter do I have?
 
-Look at the label on the converter. On an LTV it's usually near the 48 V battery.
+Look at the label on the converter. On an LVT it's usually near the 48 V battery.
 
 | You have | Use this folder | Download this file |
 |---|---|---|
@@ -57,11 +57,11 @@ The **Installation Guide** has pictures of every step, including how to make the
 
 ## Step 3: Connect the cable and set up the CAN port
 
-1. Plug the cable into one of the Cerbo GX MK2's **VE.Can 2** sockets. On an LTV, VE.Can 1 is already used by
+1. Plug the cable into one of the Cerbo GX MK2's **VE.Can 2** sockets. On an LVT, VE.Can 1 is already used by
    the Firefly and the Lithionics battery. Put the Victron terminator plug that came with the Cerbo in the other
    VE.Can 2 socket.
 2. On the Cerbo, go to **Settings › Connectivity › VE.Can port 2** (some firmware calls it **BMS-Can port**) and
-   set **CAN-bus profile** to **CAN-bus BMS LV (500 kbit/s)**. That's the speed that worked in an LTV1. If the
+   set **CAN-bus profile** to **CAN-bus BMS LV (500 kbit/s)**. That's the speed that worked in an LVT1. If the
    converter doesn't show up, try **VE.Can (250 kbit/s)**. The Installation Guide explains both.
 
 ## Step 4: Install it from a USB stick
@@ -88,18 +88,18 @@ terminator, and try the other CAN speed. The Installation Guide's troubleshootin
 
 **Removing it:** see "How do I remove it?" in the [D1](D1-monitor/README.md#faq) or [D2](D2-monitor/README.md#faq) README.
 
-## Important for stock LTV vans
+## Important for stock LVT vans
 
 > [!WARNING]
-> **This monitor shows the current. It does not limit it.** On a stock LTV, the 12 V cable is 2 AWG on a
+> **This monitor shows the current. It does not limit it.** On a stock LVT, the 12 V cable is 2 AWG on a
 > 150 A fuse, and the converter can draw more than that while boosting. The monitor lets you *see* how high the
 > current goes, but it can't protect the wiring. Talk to Grand Design or Nomadic about the lasting fix.
 
 ## How well tested is it?
 
-- **D1:** running in a Grand Design LTV1 since November 2026 (Cerbo GX MK2, Venus OS v3.85). It showed boosting
+- **D1:** running in a Grand Design LVT1 since November 2026 (Cerbo GX MK2, Venus OS v3.85). It showed boosting
   from the engine, the temperature and the history correctly.
-- **D2:** uses the same messages as the D1 and the same tested code. A few LTV owners are running it, but it
+- **D2:** uses the same messages as the D1 and the same tested code. A few LVT owners are running it, but it
   hasn't been tested by the author yet. If you have a D2, please share what you see.
 
 Both pass over 100 automated checks every time anything changes.
