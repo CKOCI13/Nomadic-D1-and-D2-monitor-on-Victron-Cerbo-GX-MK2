@@ -100,9 +100,9 @@ To install again, always use a **fresh download**. The old file on the stick has
 Download the new file and do Steps 1–6 again. Your history (lowest and highest readings, kWh) is kept. Any settings
 you changed are set back to the standard ones.
 
-## Important for stock LTV vans
+## Important for stock LVT vans
 
-The monitor **shows** the converter's current but **cannot limit it**. On a stock LTV, the 12 V cable is 2 AWG on
+The monitor **shows** the converter's current but **cannot limit it**. On a stock LVT, the 12 V cable is 2 AWG on
 a 150 A fuse, and the converter can draw more than that while boosting.
 
 ## Need help?
